@@ -134,3 +134,13 @@ business data. Knowledge search is a basic keyword match rather than semantic
 retrieval. The calculator intentionally supports a restricted set of arithmetic
 operators. The project is an educational demonstration, not a production agent
 or an order-management integration.
+
+
+## Hosted interface
+
+The assessment tasks are also available in the hosted Streamlit interface:
+
+- Live app: https://function-calling-playground.onrender.com
+- Render dashboard: https://dashboard.render.com/web/srv-dcppsanlk1mc73aov9sg
+
+The browser UI exposes Tasks 1-5, guardrail trace generation, a local function-calling playground, and an optional OpenAI-powered function-calling loop. The deterministic assessment path does not require an API key.
