@@ -1,0 +1,36 @@
+{
+  "trace": [
+    {
+      "args": {
+        "customer_id": "cust-001"
+      },
+      "call_id": "call-1",
+      "dry_run": false,
+      "estimated_tokens": 7,
+      "event": "tool_call",
+      "idempotency_key": "lookup:cust-001",
+      "side_effect": false,
+      "timestamp": "2026-12-29T11:31:12.143656+00:00",
+      "tool": "lookup_customer"
+    },
+    {
+      "attempt": 1,
+      "call_id": "call-1",
+      "event": "tool_result",
+      "result": {
+        "customer_id": "cust-001",
+        "email": "alex@example.test",
+        "status": "active"
+      },
+      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "tool": "lookup_customer"
+    },
+    {
+      "call_id": "call-3",
+      "error": "args.customer_id must be string",
+      "event": "input_rejected",
+      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "tool": "lookup_customer"
+    }
+  ]
+}

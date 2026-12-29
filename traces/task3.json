@@ -1,0 +1,41 @@
+{
+  "trace": [
+    {
+      "approved": true,
+      "call_id": "call-1",
+      "event": "approval",
+      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "tool": "send_payment_reminder"
+    },
+    {
+      "args": {
+        "customer_email": "alex@example.test",
+        "invoice_ids": [
+          "inv-100"
+        ]
+      },
+      "call_id": "call-1",
+      "dry_run": false,
+      "estimated_tokens": 16,
+      "event": "tool_call",
+      "idempotency_key": "reminder:alex@example.test:inv-100",
+      "side_effect": true,
+      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "tool": "send_payment_reminder"
+    },
+    {
+      "attempt": 1,
+      "call_id": "call-1",
+      "event": "tool_result",
+      "result": {
+        "customer_email": "alex@example.test",
+        "invoice_ids": [
+          "inv-100"
+        ],
+        "status": "sent"
+      },
+      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "tool": "send_payment_reminder"
+    }
+  ]
+}

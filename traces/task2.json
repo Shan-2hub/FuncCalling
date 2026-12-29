@@ -1,0 +1,84 @@
+{
+  "trace": [
+    {
+      "args": {
+        "customer_id": "cust-001"
+      },
+      "call_id": "call-1",
+      "dry_run": true,
+      "estimated_tokens": 7,
+      "event": "tool_call",
+      "idempotency_key": "lookup:cust-001",
+      "side_effect": false,
+      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "tool": "lookup_customer"
+    },
+    {
+      "attempt": 1,
+      "call_id": "call-1",
+      "event": "tool_result",
+      "result": {
+        "customer_id": "cust-001",
+        "email": "alex@example.test",
+        "status": "active"
+      },
+      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "tool": "lookup_customer"
+    },
+    {
+      "args": {
+        "customer_id": "cust-001"
+      },
+      "call_id": "call-3",
+      "dry_run": true,
+      "estimated_tokens": 7,
+      "event": "tool_call",
+      "idempotency_key": "invoices:cust-001",
+      "side_effect": false,
+      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "tool": "list_overdue_invoices"
+    },
+    {
+      "attempt": 1,
+      "call_id": "call-3",
+      "event": "tool_result",
+      "result": [
+        {
+          "amount": 125.0,
+          "invoice_id": "inv-100"
+        }
+      ],
+      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "tool": "list_overdue_invoices"
+    },
+    {
+      "args": {
+        "customer_email": "alex@example.test",
+        "invoice_ids": [
+          "inv-100"
+        ]
+      },
+      "call_id": "call-5",
+      "dry_run": true,
+      "estimated_tokens": 16,
+      "event": "tool_call",
+      "idempotency_key": "reminder:alex@example.test:inv-100",
+      "side_effect": true,
+      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "tool": "send_payment_reminder"
+    },
+    {
+      "call_id": "call-5",
+      "diff": {
+        "customer_email": "alex@example.test",
+        "invoice_ids": [
+          "inv-100"
+        ],
+        "status": "would_send"
+      },
+      "event": "dry_run_diff",
+      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "tool": "send_payment_reminder"
+    }
+  ]
+}
