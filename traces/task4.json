@@ -10,7 +10,7 @@
       "event": "tool_call",
       "idempotency_key": "lookup:cust-001",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "lookup_customer"
     },
     {
@@ -22,13 +22,13 @@
         "email": "alex@example.test",
         "status": "active"
       },
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "lookup_customer"
     },
     {
       "call_id": "call-3",
       "event": "throttled",
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "lookup_customer"
     }
   ]

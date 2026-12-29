@@ -8,7 +8,7 @@
       "event": "tool_call",
       "idempotency_key": "retry_probe:fixed",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.153516+00:00",
+      "timestamp": "2026-12-29T11:47:12.482522+00:00",
       "tool": "retry_probe"
     },
     {
@@ -18,7 +18,7 @@
       "error": "temporary failure; retrying",
       "event": "retry",
       "next_attempt": 2,
-      "timestamp": "2026-12-29T11:31:12.153516+00:00",
+      "timestamp": "2026-12-29T11:47:12.482522+00:00",
       "tool": "retry_probe"
     },
     {
@@ -28,7 +28,7 @@
       "result": {
         "ok": true
       },
-      "timestamp": "2026-12-29T11:31:12.165233+00:00",
+      "timestamp": "2026-12-29T11:47:12.509108+00:00",
       "tool": "retry_probe"
     },
     {
@@ -39,14 +39,14 @@
       "event": "tool_call",
       "idempotency_key": "timeout_probe:fixed",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.165233+00:00",
+      "timestamp": "2026-12-29T11:47:12.509108+00:00",
       "tool": "timeout_probe"
     },
     {
       "attempt": 1,
       "event": "timeout",
       "timeout_seconds": 0.005,
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.533595+00:00",
       "tool": "timeout_probe"
     },
     {
@@ -57,14 +57,14 @@
       "event": "tool_call",
       "idempotency_key": "validation_probe:fixed",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.533595+00:00",
       "tool": "validation_probe"
     },
     {
       "call_id": "call-6",
       "error": "result missing required fields: ok",
       "event": "output_quarantined",
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.533595+00:00",
       "tool": "validation_probe"
     },
     {
@@ -72,7 +72,7 @@
       "call_id": "call-1",
       "estimated_tokens": 7,
       "event": "budget_rejected",
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.533595+00:00",
       "tool": "lookup_customer",
       "used": 0
     },
@@ -86,7 +86,7 @@
       "event": "tool_call",
       "idempotency_key": "lookup:cust-001",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.533595+00:00",
       "tool": "lookup_customer"
     },
     {
@@ -98,7 +98,7 @@
         "email": "alex@example.test",
         "status": "active"
       },
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.535095+00:00",
       "tool": "lookup_customer"
     },
     {
@@ -111,7 +111,7 @@
       "event": "tool_call",
       "idempotency_key": "invoices:cust-001",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.535095+00:00",
       "tool": "list_overdue_invoices"
     },
     {
@@ -124,14 +124,14 @@
           "invoice_id": "inv-100"
         }
       ],
-      "timestamp": "2026-12-29T11:31:12.176447+00:00",
+      "timestamp": "2026-12-29T11:47:12.536266+00:00",
       "tool": "list_overdue_invoices"
     },
     {
       "completed_steps": 2,
       "event": "step_limit",
       "limit": 2,
-      "timestamp": "2026-12-29T11:31:12.176447+00:00"
+      "timestamp": "2026-12-29T11:47:12.536266+00:00"
     }
   ]
 }

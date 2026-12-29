@@ -50,7 +50,7 @@ Latest test output:
 
 ```text
 ...........                                                              [100%]
-12 passed in 0.08s
+19 passed in 0.11s
 ```
 
 Run `python main.py all` to recreate the JSON traces. To check for common OpenAI key-shaped strings in source files:
@@ -80,7 +80,6 @@ The source, tests, and execution traces are ready for a repository. Publishing a
 ---
 
 ## Existing Function Calling Playground
-# Function Calling Playground
 
 A small Python project demonstrating how an LLM can select and invoke constrained
 application tools, receive tool results, and produce a final answer.

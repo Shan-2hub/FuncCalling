@@ -4,7 +4,7 @@
       "approved": true,
       "call_id": "call-1",
       "event": "approval",
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "send_payment_reminder"
     },
     {
@@ -20,7 +20,7 @@
       "event": "tool_call",
       "idempotency_key": "reminder:alex@example.test:inv-100",
       "side_effect": true,
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "send_payment_reminder"
     },
     {
@@ -34,7 +34,7 @@
         ],
         "status": "sent"
       },
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "send_payment_reminder"
     }
   ]

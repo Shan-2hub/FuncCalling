@@ -10,7 +10,7 @@
       "event": "tool_call",
       "idempotency_key": "lookup:cust-001",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "lookup_customer"
     },
     {
@@ -22,7 +22,7 @@
         "email": "alex@example.test",
         "status": "active"
       },
-      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "lookup_customer"
     },
     {
@@ -35,7 +35,7 @@
       "event": "tool_call",
       "idempotency_key": "invoices:cust-001",
       "side_effect": false,
-      "timestamp": "2026-12-29T11:31:12.146428+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "list_overdue_invoices"
     },
     {
@@ -48,7 +48,7 @@
           "invoice_id": "inv-100"
         }
       ],
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "list_overdue_invoices"
     },
     {
@@ -64,7 +64,7 @@
       "event": "tool_call",
       "idempotency_key": "reminder:alex@example.test:inv-100",
       "side_effect": true,
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "send_payment_reminder"
     },
     {
@@ -77,7 +77,7 @@
         "status": "would_send"
       },
       "event": "dry_run_diff",
-      "timestamp": "2026-12-29T11:31:12.148023+00:00",
+      "timestamp": "2026-12-29T11:47:12.475862+00:00",
       "tool": "send_payment_reminder"
     }
   ]
